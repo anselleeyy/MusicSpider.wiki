@@ -1,3 +1,7 @@
+# Music Spider
+
+> 基于网易云音乐 API 的音乐数据爬虫脚本
+
 ## 快速开始
 
 * [Music Spider 使用教程]()
